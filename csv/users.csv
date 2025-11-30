@@ -1,4 +1,2 @@
-ID,Name,FaceImage
-1,Tamzidul,users/1_Tamzidul.jpg
-2,Tamzidul Islam,users/2_Tamzidul Islam.jpg
-3,Mominur,users/3_Mominur.jpg
+ID,Name,Email,Password,FaceImage
+2,tamzidul,admin@gmail.com,123456789,users/2_tamzidul.jpg
